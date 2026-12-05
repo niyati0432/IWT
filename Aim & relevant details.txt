@@ -1,0 +1,54 @@
+PRACTICAL LAB FILE SUMMARY: INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)
+
+
+1. DOCUMENT & SUBMISSION DETAILS
+
+- Course Name   : Introduction to Web Technologies (26CSE0106)
+- Program       : Bachelor of Engineering (CSE), 1st Semester, Batch-2026
+- Department    : Department of Computer Science and Engineering
+- Institution   : Chitkara University School of Engineering and Technology, Punjab
+- Submitted By  : Niyati Bansal (Roll No.: 2610990432, Group No.: 9)
+- Submitted To  : Dr. Abhishek Khanna (Assistant Professor, CSE)
+
+
+2. OVERALL AIM OF THE FILE
+
+To document 24 progressive web development practical experiments covering web architecture fundamentals, semantic HTML5 structure, form validation, SEO, accessibility, CSS3 styling and responsive layouts, Bootstrap 5 components, debugging, asset optimization, and static website deployment on GitHub Pages.
+
+
+3. INDEX OF EXPERIMENTS & AIMS
+
+Exp 01: Explain Client-Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+Exp 02: Create a basic HTML5 webpage for a personal profile demonstrating HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+Exp 03: Build a department webpage using semantic HTML5 elements (<header>, <nav>, <section>, <article>, <aside>, and <footer>).
+Exp 04: Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+Exp 05: Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+Exp 06: Create an HTML5 online student registration form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+Exp 07: Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other attributes.
+Exp 08: Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices.
+Exp 09: Create a college/student portal webpage with an organized navigation menu, structured content sections, buttons, forms, and feedback messages applying basic UI/UX principles.
+Exp 10: Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, and keyboard-friendly navigation.
+Exp 11: Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+Exp 12: Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity and inheritance.
+Exp 13: Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
+Exp 14: Develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing.
+Exp 15: Create a responsive news portal webpage using viewport units, relative units, breakpoints, and media queries for mobile phones, tablets, and desktops.
+Exp 16: Develop a webpage with pseudo-classes and pseudo-elements (::before and ::after) to insert decorative or functional content without modifying HTML.
+Exp 17: Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and interface elements.
+Exp 18: Develop a webpage layout using the Bootstrap Grid System and Utility Classes.
+Exp 19: Build a student portal interface using Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components.
+Exp 20: Identify and correct HTML5 and CSS3 alignment, link, and syntax errors using Browser Developer Tools and validate the corrected code.
+Exp 21: Test a responsive college event webpage across different browsers and screen sizes, identify compatibility issues, and optimize images, CSS, and media resources.
+Exp 22: Deploy a tested and optimized static website on GitHub Pages by creating and configuring a repository and uploading website files.
+Exp 23: Perform maintenance of the deployed website by updating content, fixing broken links, validating HTML/CSS, and verifying accessibility and responsiveness.
+Exp 24: Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization, and deployment techniques as a mini project.
+
+
+4. STRUCTURE OF EACH EXPERIMENT
+
+Each practical entry in the document follows a standard lab format:
+1. Aim
+2. Program (Complete HTML/CSS/Bootstrap Source Code)
+3. Scenario / Working Explanation
+4. Output Screenshot (Browser rendering)
+5. Conclusion
